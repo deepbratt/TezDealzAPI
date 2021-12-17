@@ -95,8 +95,6 @@ typings/
 
 # dotenv environment variables file
 
-.env
-.env.test
 
 # parcel-bundler cache (https://parceljs.org/)
 
@@ -148,4 +146,7 @@ tests
 carMakeModel.json
 adsDataFile.json
 adsDataFileNew.json
+prodData.json
+prodDatabaseForCars.json
 
+config.bat
